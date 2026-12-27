@@ -2385,7 +2385,7 @@ justify-content: center;
 
   .header .logo {
     width: 75px;
-    height: auto;
+    height: max-content;
     flex-shrink: 0;
   }
 
@@ -2421,4 +2421,63 @@ justify-content: center;
     font-size: 9px;
   }
 
+}
+/* MOBILE HEADER — FINAL FIX */
+
+@media (max-width: 650px) {
+
+  .header .header-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* Bigger logo */
+  .header .logo {
+    width: 145px;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  /* Smaller hamburger, slightly away from right edge */
+  .header .menu-button {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: 5px;
+    padding: 6px;
+    font-size: 19px;
+    cursor: pointer;
+  }
+
+  /* Dropdown */
+  .header .navigation {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px;
+    background-color: #fffefa;
+    opacity: 1;
+    border: 1px solid #eeeaf7;
+    z-index: 999;
+  }
+
+  /* Show dropdown */
+  .header .navigation.navigation-open {
+    display: flex !important;
+  }
+
+  .header .navigation a {
+    display: block;
+    padding: 13px 12px;
+    font-size: 14px;
+  }
 }
