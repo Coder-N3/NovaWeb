@@ -1827,17 +1827,12 @@ justify-content: center;
 ================================= */
 
 .contact-page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   padding-bottom: 100px;
   
 }
 
 .contact-page .inner-hero {
-  width: 100%;
-  text-align: center;
-  align-items: center;
+
   margin-bottom: 45px;
 }
 

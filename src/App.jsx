@@ -295,20 +295,19 @@ function Home() {
   <ProjectVideo
     video="/videos/project2.mp4"
     name="Graceful Clothes"
-     category="Graceful clothes that make you waer them again and again."
+     category="Graceful clothes that make you wear them again and again."
     number="02"
   />
 
   <ProjectVideo
-    video="/videos/project3.mp4"
-    name="Delicious Deserts"
+    video="/videos/project3.png"
+    name="Delicious Desserts"
      category="Delicious Deserts that make you visit again."
     number="03"
   />
 </div>
         <p className="sample-note">
-          These are sample visual references and not completed client projects. These are not 
-          sold just made for showcase.To know more about samples click Discover Projects. To see a samples live contact 8930762800.
+          These are sample projects created to showcase our creative design and development capabilities. They are not completed client projects. To learn more about our sample work, visit the Discover Projects section. For live previews, please contact us at 8930762800.
 
         </p>
       </section>
@@ -517,9 +516,9 @@ function Projects() {
         />
 
         <ProjectVideo
-          video="/videos/project3.mp4"
+          video="/videos/project3.png"
           name="Delicious Deserts"
-          category="This project costs about 1000 to 3000 only. It includes multipe order features and the time taken to build it was about 2 hours."
+          category="This project costs about 1000 to 3000 only. It includes multipe order features and the time taken to build it was about 2 hours. Right now the vedio isnt available because of some temporary website issues we are working on it and soon a vedio would be available."
           number="03"
         />
       </div>
